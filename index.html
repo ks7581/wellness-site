@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>E-Book Guide by Dr. Shelly Sharma</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Free E-Book Guide</p>
+        <h1>
+          A Wellness Blueprint by
+          <span class="highlight">Dr. Shelly Sharma</span>
+        </h1>
+        <p class="subtitle">
+          This blueprint is a carefully curated guide designed to support you
+          on your health journey — helping you connect with your body and
+          embrace sustainable wellness.
+        </p>
+        <p class="note">
+          Share your details in a short form and get the guide delivered to your inbox.
+        </p>
+
+        <a
+          class="primary-button"
+          href="https://docs.google.com/forms/d/e/1FAIpQLScJ6dpjgHVOZwGOUoVjwzugblmDc3djzmIpMZNByPMQBvwvtw/viewform"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Get the Free E-Book
+        </a>
+
+        <p class="small-print">
+          No spam — just your guide and occasional helpful updates.
+        </p>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="card">
+        <h2>What’s inside the guide?</h2>
+        <ul class="feature-list">
+          <li>Gentle, practical steps to reconnect with your body.</li>
+          <li>Foundations of sustainable, long-term wellness.</li>
+          <li>Simple frameworks you can revisit at any stage of your journey.</li>
+        </ul>
+      </section>
+
+      <section class="card secondary">
+        <h2>Who is this for?</h2>
+        <p>
+          This guide is for anyone who feels ready to slow down, listen inward,
+          and build a kinder, more sustainable relationship with their health —
+          without crash diets, punishment, or perfectionism.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Dr. Shelly Sharma · All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
